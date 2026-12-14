@@ -191,7 +191,7 @@ FixVolume/
 │       │   ├── FixSoundWidgetProvider.java # Home-screen widget
 │       │   ├── FixSoundTileService.java    # Quick Settings tile
 │       │   ├── FixSoundActivity.java       # Transparent widget trampoline
-│       │   ├── FixSoundReceiver.java       # Optional internal broadcast entry point
+│       │   ├── FixSoundReceiver.java       # Internal broadcast entry point (not currently wired)
 │       │   └── SoundWatchJobService.java   # Widget-only visual refresh
 │       └── res/                            # Layouts, drawables and strings
 ├── docs/
@@ -217,7 +217,7 @@ flowchart LR
     F --> W[Refresh widget and tile]
 ```
 
-`MainActivity`, `FixSoundActivity`, `FixSoundTileService`, and the optional broadcast receiver all delegate to `SoundFixer`, so the one-tap behavior stays identical everywhere.
+`MainActivity`, `FixSoundActivity`, and `FixSoundTileService` all delegate to `SoundFixer`, so the one-tap behavior stays identical everywhere.
 
 The widget launches the transparent, no-history `FixSoundActivity` instead of relying on a background broadcast. This works around realme UI's `OplusHansManager` restrictions on audio changes from background widget taps.
 
