@@ -4,11 +4,14 @@ app/build
 local.properties
 .idea
 .git
+.github
+docs
 memory
 platform-tools
 signing
 keystore.properties
 AGENTS.md
+*.md
 *.apk
 *.iml
 *.log
