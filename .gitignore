@@ -1,0 +1,35 @@
+# Operator/assistant instructions — private to the workspace
+AGENTS.md
+
+# Internal project memory — may contain device and signing notes
+memory/
+
+# Signing secrets and keys
+keystore.properties
+signing/
+*.jks
+*.keystore
+*.p12
+
+# Android / Gradle build output
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.iml
+.idea/
+
+# Local ADB/platform tools
+platform-tools/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log

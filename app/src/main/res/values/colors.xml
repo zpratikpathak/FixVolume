@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FAF7F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_warm">#F5F0E8</color>
+    <color name="text_primary">#1E1B18</color>
+    <color name="text_secondary">#655E54</color>
+    <color name="text_muted">#8C8479</color>
+    <color name="green">#0D9455</color>
+    <color name="green_dark">#086E3E</color>
+    <color name="green_soft">#E6F5EC</color>
+    <color name="green_border">#BFE5CE</color>
+    <color name="amber">#B86200</color>
+    <color name="amber_soft">#FFF4E0</color>
+    <color name="amber_border">#F2D29B</color>
+    <color name="red">#C93B32</color>
+    <color name="red_soft">#FDECEA</color>
+    <color name="red_border">#F5C6C3</color>
+    <color name="heart_rose">#E24C5E</color>
+    <color name="heart_pill_bg">#FDF0F2</color>
+    <color name="heart_pill_border">#F7D7DC</color>
+    <color name="border">#E8E1D6</color>
+    <color name="divider">#F0EBE2</color>
+    <color name="neutral_soft">#F3EFE9</color>
+    <color name="neutral_border">#E5DED3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_85">#D9FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

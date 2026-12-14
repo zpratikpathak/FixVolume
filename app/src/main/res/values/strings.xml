@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fix Volume</string>
+    <string name="tagline">One tap. Sound back on.</string>
+
+    <string name="status_ready_title">Sound is ready</string>
+    <string name="status_ready_detail">Ring volume is %1$d%%. Tap the green button any time the phone goes quiet.</string>
+    <string name="status_ready_detail_selected">Your selected sounds are set. Tap the green button any time the phone goes quiet.</string>
+    <string name="status_silent_title">The phone is on silent</string>
+    <string name="status_silent_detail">One tap turns the ringer back on at %1$d%%.</string>
+    <string name="status_silent_detail_no_ring">One tap turns silent mode off. Ring volume is left as it is.</string>
+    <string name="status_dnd_title">Do Not Disturb is on</string>
+    <string name="status_dnd_detail">One tap turns it off and restores the ringer.</string>
+    <string name="status_media_title">Media is muted</string>
+    <string name="status_media_detail">One tap restores your media volume.</string>
+    <string name="status_setup_title">Choose your sounds</string>
+    <string name="status_setup_detail">Turn on the switches below, slide to set the levels, then tap the button.</string>
+    <string name="status_access_title">One permission needed</string>
+    <string name="status_access_detail">Allow Do Not Disturb access once. After that, one tap is all it takes.</string>
+    <string name="status_error_title">Could not fix the sound</string>
+    <string name="status_error_detail">%1$s</string>
+
+    <string name="fix_sound">FIX\nSOUND</string>
+    <string name="allow_access">ALLOW\nACCESS</string>
+    <string name="set_up_sounds">SET UP\nSOUNDS</string>
+    <string name="fixing_sound">FIXING\nSOUND</string>
+    <string name="last_fixed">Last fixed: %1$s</string>
+
+    <string name="permission_card_title">Why is this permission needed?</string>
+    <string name="permission_card_body">Android only lets an app switch silent mode off when it has Do Not Disturb access. Fix Volume uses it only to restore your sound.</string>
+    <string name="permission_settings_hint">Settings → Apps → Special app access → Do Not Disturb access → Fix Volume</string>
+    <string name="open_settings">OPEN SETTINGS</string>
+
+    <string name="keep_handy_title">Make it one tap</string>
+    <string name="keep_handy_body">Add a big button to the home screen or a tile to Quick Settings.</string>
+    <string name="add_widget">Add home button</string>
+    <string name="add_tile">Add Quick Settings tile</string>
+
+    <string name="options_title">Sounds to fix</string>
+    <string name="level_label">Ring &amp; Notifications</string>
+    <string name="call_level_label">In-call volume</string>
+    <string name="media_level_label">Media (videos &amp; music)</string>
+    <string name="alarm_level_label">Alarm volume</string>
+    <string name="slider_off">Off</string>
+    <string name="switch_ring">Control Ring and Notifications volume</string>
+    <string name="switch_call">Control in-call volume</string>
+    <string name="switch_media">Control media volume</string>
+    <string name="switch_alarm">Control alarm volume</string>
+    <string name="level_hint">Turn on a switch to let Fix Volume control that sound. Slide to choose its level.</string>
+    <string name="turn_off_dnd">Turn off Do Not Disturb</string>
+    <string name="vibrate_confirm">Vibrate when fixed</string>
+    <string name="footer">Works offline · No ads · No internet</string>
+    <string name="made_by">Made by Mini Pratik</string>
+    <string name="accessibility_heart">Heart</string>
+
+    <string name="toast_permission_needed">Allow Do Not Disturb access first.</string>
+    <string name="toast_access_granted">Access granted. You are ready.</string>
+    <string name="toast_sound_restored">Sound restored. Ring volume %1$d%%.</string>
+    <string name="toast_sounds_restored">Selected sounds restored.</string>
+    <string name="toast_enable_slider">Turn on at least one sound switch below.</string>
+    <string name="toast_fix_failed">Could not restore sound: %1$s</string>
+    <string name="toast_widget_prompt">Confirm the Fix Sound button on your home screen.</string>
+    <string name="toast_widget_unsupported">This launcher does not support adding widgets from an app.</string>
+    <string name="toast_tile_added">Fix Volume was added to Quick Settings.</string>
+    <string name="toast_tile_already">Fix Volume is already in Quick Settings.</string>
+    <string name="toast_tile_denied">The Quick Settings tile was not added.</string>
+    <string name="toast_tile_unsupported">Open Quick Settings, tap Edit, and drag Fix Volume into place.</string>
+
+    <string name="dialog_widget_title">Add the home button</string>
+    <string name="dialog_widget_message">Long-press an empty spot on the home screen, tap Widgets, then drag Fix Volume onto the screen.</string>
+    <string name="dialog_tile_title">Add the Quick Settings tile</string>
+    <string name="dialog_tile_message">Swipe down twice to open Quick Settings, tap the edit pencil, find Fix Volume, and drag it to the top.</string>
+    <string name="dialog_settings_failed_title">Could not open settings</string>
+    <string name="dialog_settings_failed_message">Open Settings → Apps → Special app access → Do Not Disturb access and allow Fix Volume.</string>
+    <string name="dialog_error_title">Sound not restored</string>
+    <string name="dialog_ok">OK</string>
+
+    <string name="tile_label">Fix Volume</string>
+    <string name="tile_desc_ready">Sound is on. Tap to fix again.</string>
+    <string name="tile_desc_silent">Tap to restore sound.</string>
+    <string name="tile_desc_access">Tap to allow sound access.</string>
+    <string name="tile_desc_setup">Tap to choose sounds in the app.</string>
+    <string name="tile_subtitle_ready">Sound is on</string>
+    <string name="tile_subtitle_silent">Tap to restore</string>
+    <string name="tile_subtitle_access">Setup needed</string>
+    <string name="tile_subtitle_setup">Choose sounds</string>
+
+    <string name="widget_name">Fix Sound</string>
+    <string name="widget_title">Sound Ready</string>
+    <string name="widget_subtitle">Ring %1$d%% · Tap to fix</string>
+    <string name="widget_title_silent">Tap to Fix!</string>
+    <string name="widget_subtitle_silent">Phone is silent</string>
+    <string name="widget_subtitle_dnd">Do Not Disturb is on</string>
+    <string name="widget_subtitle_media">Media is muted</string>
+    <string name="widget_subtitle_selected">Sounds set · Tap to fix</string>
+    <string name="widget_subtitle_setup">Choose sounds in app</string>
+    <string name="widget_title_access">Setup Needed</string>
+    <string name="widget_subtitle_access">Tap to allow access</string>
+    <string name="widget_description">One tap puts the ringer back on and turns off silent mode.</string>
+
+    <string name="unknown_error">Unknown error</string>
+    <string name="accessibility_logo">Fix Volume speaker logo</string>
+    <string name="accessibility_status">Current sound status</string>
+    <string name="accessibility_speaker">Speaker</string>
+    <string name="accessibility_widget_button">Fix Sound. Tap to restore the ringer.</string>
+</resources>

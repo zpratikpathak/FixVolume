@@ -1,0 +1,14 @@
+.gradle
+build
+app/build
+local.properties
+.idea
+.git
+memory
+platform-tools
+signing
+keystore.properties
+AGENTS.md
+*.apk
+*.iml
+*.log
